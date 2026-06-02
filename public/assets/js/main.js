@@ -144,8 +144,8 @@ window.addEventListener("scroll", scrollActive);
 const sr = ScrollReveal({
   origin: "top",
   distance: "60px",
-  duration: 2000,
-  delay: 300,
+  duration: 1200,
+  delay: 100,
   reset: true, // Animation repeat
 });
 
